@@ -1,5 +1,5 @@
 Start 
-![Start GCV](branches//pictures/serialPortClosed.png)
+![Start GCV](Pictures/serialPortClosed.png)
 
 Connected
 ![Connected to Grbl 115200 bauds COM5](https://github.com/LETARTARE/GCV/blob/Images/4.x/GCV_Start.jpg)
