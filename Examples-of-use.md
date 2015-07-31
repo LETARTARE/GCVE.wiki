@@ -1,6 +1,6 @@
 **Start**
 
-![Start GCV](pictures/serialPortClosed.png)
+![Start GCV](trunk/pictures/serialPortClosed.png)
 
 **Opened**
 
