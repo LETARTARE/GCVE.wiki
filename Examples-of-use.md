@@ -1,4 +1,5 @@
-Start 
+Closed 
+
 ![Start GCV](Pictures/serialPortClosed.png)
 
 Connected
