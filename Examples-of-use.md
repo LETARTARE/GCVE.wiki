@@ -1,15 +1,16 @@
-Closed 
+**Start**
 
-![Start GCV](Pictures/serialPortClosed.png)
+![Start GCV](/pictures/serialPortClosed.png)
 
-Connected
-![Connected to Grbl 115200 bauds COM5](https://github.com/LETARTARE/GCV/blob/Images/4.x/GCV_Start.jpg)
+**Opened**
 
-Send file 
-![Load file ans send to Grbl](https://github.com/LETARTARE/GCV/blob/Images/4.x/GCV_SendFile.jpg)
+![Start GCV](/pictures/serialPortOpened.png)
 
-Pause 
-![Pause ](https://github.com/LETARTARE/GCV/blob/Images/4.x/GCV_Pause.jpg)
+**Connected**
 
-Animation (not connected)
-![Animation ](https://github.com/LETARTARE/GCV/blob/Images/4.x/GCV_Animation.jpg)
+![Connected to Grbl 115200 bauds COM5](/pictures/serialPortConnected.png)
+
+![Connected : console 'Receive'](/pictures/afterConnecting.png)
+
+![Connected : diaplay panel](/pictures/panelDisplayafterConnecting.png )
+
