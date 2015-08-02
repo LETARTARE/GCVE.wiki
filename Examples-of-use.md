@@ -13,5 +13,5 @@
 
 **Display connected**
 
-![Connected : diaplay panel](https://github.com/LETARTARE/GCV/blob/Images/4.x/panelDisplayafterConnecting.png)
+![Connected : display panel](https://github.com/LETARTARE/GCV/blob/Images/4.x/panelDisplayafterConnecting.png)
 
