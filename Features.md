@@ -61,7 +61,7 @@
            - receives all operating messages during use and especially displays lines executed by Grbl when sending file  
           -  also allows you to send commands to Grbl by the buttons on the top right  
        - *File*  
-       		- on utilise le nenu 
+       		- **is used nenu**
        		![Load file to Edit](https://github.com/LETARTARE/GCV/raw/Images/4.x/loadFileToEdit.png)
 
             ![File](https://github.com/LETARTARE/GCV/raw/Images/4.x/fileConsole.png) 
@@ -74,9 +74,9 @@
        - *Code*  
 	       - **Load a file**
 	       ![Load file](https://github.com/LETARTARE/GCV/raw/Images/4.x/loadFile.png)  
-
+			- **Sending file**
             ![Sending](https://github.com/LETARTARE/GCV/raw/Images/4.x/sendingConsole.png)  
-            - **Sending file**
+            
               - receives at the beginning all the *numbered* lines to be sent from the file 
               - during the show highlighted brand commonly issued online
               - a visual to center the course on three criteria:
@@ -84,6 +84,7 @@
 					* on the treated online
 					* on any line
            - **Animation 3D** (Animate pressed) 
+	           ![Animation](https://github.com/LETARTARE/GCV/raw/Images/4.x/animateFile.png)  
                  - use XYZ axes
                  - regardless of the connection :
                  - when loading a file, you can read its contents in the console 'Sending', which will launch the manual or automatic animation,
