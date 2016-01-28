@@ -77,9 +77,10 @@
         	
        - *Code*  
 	       - *Load a file*
+
 	       ![Load file](https://github.com/LETARTARE/GCV/raw/Images/4.x/loadFile.png)
 			- *Sending file*
-            ![Sending](https://github.com/LETARTARE/GCV/raw/Images/4.x/sendingConsole.png)
+               ![Sending](https://github.com/LETARTARE/GCV/raw/Images/4.x/sendingConsole.png)
             
               - receives at the beginning all the *numbered* lines to be sent from the file
               - during the show highlighted brand commonly issued online
