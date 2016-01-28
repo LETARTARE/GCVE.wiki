@@ -45,7 +45,7 @@
        - a button **...End** immediate ending allows forced to abandon the emissions controls,  
        
             ![Control end](https://github.com/LETARTARE/GCV/raw/Images/4.x/controlEnd.png)  
-    3. ######Consoles ('Receive', 'Sending', 'File')
+    3. ######Consoles ('Receive', 'File', 'Code')
         - with the ability to copy,
         - delete text part,
         - delete the selected (or all) text,
@@ -55,7 +55,10 @@
             ![Receive](https://github.com/LETARTARE/GCV/raw/Images/4.x/receiveConsole.png)  
            - receives all operating messages during use and especially displays lines executed by Grbl when sending file  
           -  also allows you to send commands to Grbl by the buttons on the top right  
-      - *Sending*  
+       - *File*  
+            ![File](https://github.com/LETARTARE/GCV/raw/Images/4.x/fileConsole.png)  
+            edit, save, search the text for the console 'File'   
+       - *Code*  
             ![Sending](https://github.com/LETARTARE/GCV/raw/Images/4.x/sendingConsole.png)  
             - **Sending file**
               - receives at the beginning all the *numbered* lines to be sent from the file 
@@ -67,9 +70,7 @@
                  - during animation  
                   - in manual mode, the selection of a line indicates its position in the 3D view  you can use the mouse to select a line of code or the navigation buttons or sliders keyboard arrows,
                     - in automatic mode (Run pressed) you can adjust the period of the animation
-        - *File*  
-            ![File](https://github.com/LETARTARE/GCV/raw/Images/4.x/fileConsole.png)  
-            edit, save, search the text for the console 'File'  
+        
 - **3D viewer**
     - Viewer3D  
     ![View 3D travel](https://github.com/LETARTARE/GCV/raw/Images/4.x/view3DTravel.png)
@@ -219,4 +220,4 @@
 
 - **Translation**
     - only French  
-        ![Translation](https://github.com/LETARTARE/GCV/raw/Images/4.x/translationFrench.png)>>>>>>> .r25
+        ![Translation](https://github.com/LETARTARE/GCV/raw/Images/4.x/translationFrench.png)
