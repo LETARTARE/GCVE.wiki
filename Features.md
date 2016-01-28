@@ -1,7 +1,13 @@
-- **Serial link**
-    
-    ![Start GCV](https://github.com/LETARTARE/GCV/raw/Images/4.x/serialPortOpened.png)
-  
+	Does not correctly write the English language,
+	if you find any spelling or grammatical errors, feel free to correct
+
+----------
+
+
+ **Serial link**
+
+![Start GCV](https://github.com/LETARTARE/GCV/raw/Images/4.x/serialPortOpened.png)
+
   * only enumerates the virtual USB ports,
   * uses '**EventDriven**' mode (asynchronous events, not polling mode),
   * connection standby time, adjustable in the options,
@@ -66,14 +72,17 @@
         	- print the selected (or all) 
         	
        - *Code*  
+	       - **Load a file**
+	       ![Load file](https://github.com/LETARTARE/GCV/raw/Images/4.x/loadFile.png)  
+
             ![Sending](https://github.com/LETARTARE/GCV/raw/Images/4.x/sendingConsole.png)  
             - **Sending file**
               - receives at the beginning all the *numbered* lines to be sent from the file 
               - during the show highlighted brand commonly issued online
               - a visual to center the course on three criteria:
-					- emitted on line
-					- on the treated online
-					- on any line
+					* emitted on line
+					* on the treated online
+					* on any line
            - **Animation 3D** (Animate pressed) 
                  - use XYZ axes
                  - regardless of the connection :
