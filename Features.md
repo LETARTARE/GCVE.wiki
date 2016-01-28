@@ -7,13 +7,14 @@
   * connection standby time, adjustable in the options,
   * automatic opening of the last open serial port, adjustable in the options,
   * shows the states of the connection: closed, opened, connected. 
+  * automatically detects the connection and disconnection of the USB cable Grbl
   * to send a sequence of  'gcode' lines to Grbl, GCV offers two way dialog :
 	   * **anticipation** : reflects the RX buffer state (used in 'Check' mode)
 	   * **simple** : call-response (used in 'Sending' mode)  
 	   
 - **Axes** 
     - 3 axes X, Y, Z with Grbl >= 1.0,
-    - also the use of four axes is now provided for _**testing**_  (A, B, C, U, V, W choice).
+    - also the use of fourth axe is now provided for _**testing**_  (A, B, C, U, V, W choice).
 
 	![Fourth axis](https://github.com/LETARTARE/GCV/raw/Images/4.x/fourthAxe.png)
 - **Manual command (Jog)**
@@ -24,11 +25,10 @@
     - the incremental value step manual controls is defined by a slide and a display, can be adjusted finely by keyboard keys,
     - each axes has an adjustable feed rate according to the maximum value of Grbl, can be adjusted finely by keyboard keys,
     - two minimum and maximum buttons are available for each axis,
-    - chaque axe peu-être piloté au clavier    
-	 ![Jog key](https://github.com/LETARTARE/GCV/raw/Images/4.x/keys6Jog.png .png)
-  
-    - homing and standby new button for all axes,
-    - three buttons allow positions defined by the user (H1, H2, OP)
+    - each axis can be controlled from the keyboard	 
+	![Jog key](https://github.com/LETARTARE/GCV/raw/Images/4.x/keys6Jog.png) 
+    - homing and standby new button for all axes
+    - three buttons allow positions defined by the user (H1, H2, OP=origin workpiece )
     - the instantaneous speed is displayed during movement,
 - **Displays**
     
@@ -41,32 +41,39 @@
         - display machine positions, work positions with 'Lcd'  
         ![Positions display](https://github.com/LETARTARE/GCV/raw/Images/4.x/positionsDisplay.png)  
     2. ######Control emission
-        - a countdown of working time to track its progress
-        
+        - a countdown of working time to track its progress        
           ![CountDown State](https://github.com/LETARTARE/GCV/raw/Images/4.x/countDownState.png)
         - a button **Scan status** gives the state of the scan status Grbl and if it is active indicates the scanning period
-      - a toggle button to **pause** sending gcode file at the end of the current line, will send to 'Grbl', and **resume** sending,  
-       - a button **...End** immediate ending allows forced to abandon the emissions controls,  
-       
+        - two visual provide an estimate of the total duration and the estimated time remaining 
+        - a toggle button to **pause** sending gcode file at the end of the current line, will send to 'Grbl', and **resume** sending,  
+        - a button **...End** immediate ending allows forced to abandon the emissions controls,        
             ![Control end](https://github.com/LETARTARE/GCV/raw/Images/4.x/controlEnd.png)  
-    3. ######Consoles ('Receive', 'File', 'Code')
-        - with the ability to copy,
-        - delete text part,
-        - delete the selected (or all) text,
-        - print the selected (or all) text
+    3. ######Consoles ('Receive', 'File', 'Code')       
         
         - *Receive*  
             ![Receive](https://github.com/LETARTARE/GCV/raw/Images/4.x/receiveConsole.png)  
            - receives all operating messages during use and especially displays lines executed by Grbl when sending file  
           -  also allows you to send commands to Grbl by the buttons on the top right  
        - *File*  
-            ![File](https://github.com/LETARTARE/GCV/raw/Images/4.x/fileConsole.png)  
-            edit, save, search the text for the console 'File'   
+       		- on utilise le nenu 
+       		![Load file to Edit](https://github.com/LETARTARE/GCV/raw/Images/4.x/loadFileToEdit.png)
+
+            ![File](https://github.com/LETARTARE/GCV/raw/Images/4.x/fileConsole.png) 
+           - edit, save, search the text for the console 'File', 
+			- with the ability to copy,
+        	- delete text part,
+        	- delete the selected (or all) text,
+        	- print the selected (or all) 
+        	
        - *Code*  
             ![Sending](https://github.com/LETARTARE/GCV/raw/Images/4.x/sendingConsole.png)  
             - **Sending file**
               - receives at the beginning all the *numbered* lines to be sent from the file 
               - during the show highlighted brand commonly issued online
+              - a visual to center the course on three criteria:
+					- emitted on line
+					- on the treated online
+					- on any line
            - **Animation 3D** (Animate pressed) 
                  - use XYZ axes
                  - regardless of the connection :
@@ -78,6 +85,7 @@
 - **3D viewer**
     - Viewer3D  
     ![View 3D travel](https://github.com/LETARTARE/GCV/raw/Images/4.x/view3DTravel.png)
+
 	   - shows the movement of the virtual tool indicating the current position XYZ 
 	   - the scene may move using the mouse
 	   - a help button to explain the multiple possible actions on the drawing by utilsation keyboard and mouse,
@@ -86,32 +94,55 @@
 	   - different views are available by buttons,
 	   - display axes oriented,
 	   - display a grid in the XY plane,
-	   - choice of deleting lines G0, G1.
+	   - choice of viewing lines G0, G1.
 - **Settings Grbl**
     - settings  
         ![Settings Grbl](https://github.com/LETARTARE/GCV/raw/Images/4.x/settingsGrbl.png)
+		- IMPORTANT a remark :
+		**GCV uses the same unit as the unit's report Grbl**
+			- If the box 'report inches' is **checked**: GCV uses inches
+			- If the box 'report inches' is **unchecked**: GCV uses **millimeters**
+			- Any other combination possible
 
 - **Parameters Grbl**
     - parameters  
      ![Parameters Grbl](https://github.com/LETARTARE/GCV/raw/Images/4.x/parametersGrbl.png)
+		- the table '**Parameters**' lets you choose a coordinate system 'G5N'
+			- the checkbox on the left choose the values to display
+				- **unchecked** -> system offset : **W** -> write to Grbl
+				- **checked** -> Xw Yw Zw Tw parameters : **G5N** -> sends the command
+					
 
 - **Options GCV**
     - options  
         ![Options GCV](https://github.com/LETARTARE/GCV/raw/Images/4.x/optionsGCV.png)
+		-  Before you do anything, you must **set** the GCV behavior
+		-  For machining you must define the **origin point** of the workpiece in the Machine space
+		-  Also set the period of Grbl reports in ms [30..1000]
+		- Now if **program end** does not exist, GCV adds a **'M30'** after the last line of g-code
+		- In this version the most unrecognized commands are commented out (...) and (M6) also
+		- It is recommended not to use the increase in 3D visualization, because currently it slows down the execution speed of large files : *you have a progress bar and two estimates of duration that replace*
+		-  ...
+		- All these options are saved at the end of session
 
 - **Help code**
     - help code  
         ![Help code](https://github.com/LETARTARE/GCV/raw/Images/4.x/helpCode.png)
+	- the blue texts are links that call your Internet browser
 
 - **Help errors**
     - help errors  
         ![Help cerrors](https://github.com/LETARTARE/GCV/raw/Images/4.x/helpErrors.png)
+	- the blue texts are links that call your Internet browser
     
 - **Help LinuxCnc**
     - help LinuxCnc  
         ![Help LinuxCNc](https://github.com/LETARTARE/GCV/raw/Images/4.x/helpLinuxCnc.png)
+	- the blue texts are links that call your Internet browser
 
 - **Translation**
     - only French  
         ![Translation](https://github.com/LETARTARE/GCV/raw/Images/4.x/translationFrench.png)
+		- All texts as well as aid have been translated except the section on 'LinuxCNC'
+	- You can in 'Options GCV' impose always have the text in English
 
