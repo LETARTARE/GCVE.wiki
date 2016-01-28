@@ -39,9 +39,10 @@
     - the instantaneous speed is displayed during movement,
 
 - **Displays**
-    1.  ######States
+    1.######States
         - displays the requested feed speed and the real speed provided by Grbl with 'Lcd',
         - also displays the states of the units, mode of travel, the work plan, the coordinate system in progress ...
+
          ![State display](https://github.com/LETARTARE/GCV/raw/Images/4.x/stateDisplay.png)
         - display coolant state and last spindle speed,
          ![State spindle](https://github.com/LETARTARE/GCV/raw/Images/4.x/stateSpindle.png)
