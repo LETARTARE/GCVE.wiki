@@ -12,7 +12,7 @@
   * uses '**EventDriven**' mode (asynchronous events, not polling mode),
   * connection standby time, adjustable in the options,
   * automatic opening of the last open serial port, adjustable in the options,
-  * shows the states of the connection: closed, opened, connected. 
+  * shows the states of the connection: closed, opened, connected.
   * automatically detects the connection and disconnection of the USB cable Grbl
   * to send a sequence of  'gcode' lines to Grbl, GCV offers two way dialog :
 	   * **anticipation** : reflects the RX buffer state (used in 'Check' mode)
@@ -20,7 +20,7 @@
 	   
 - **Axes** 
     - 3 axes X, Y, Z with Grbl >= 1.0,
-    - also the use of fourth axe is now provided for _**testing**_  (A, B, C, U, V, W choice).
+    - also the use of fourth axe is now provided for _**testing**  (A, B, C, U, V, W choice).
 
 	![Fourth axis](https://github.com/LETARTARE/GCV/raw/Images/4.x/fourthAxe.png)
 - **Manual command (Jog)**
@@ -31,64 +31,69 @@
     - the incremental value step manual controls is defined by a slide and a display, can be adjusted finely by keyboard keys,
     - each axes has an adjustable feed rate according to the maximum value of Grbl, can be adjusted finely by keyboard keys,
     - two minimum and maximum buttons are available for each axis,
-    - each axis can be controlled from the keyboard	 
+    - each axis can be controlled from the keyboard
 	![Jog key](https://github.com/LETARTARE/GCV/raw/Images/4.x/keys6Jog.png) 
     - homing and standby new button for all axes
     - three buttons allow positions defined by the user (H1, H2, OP=origin workpiece )
     - the instantaneous speed is displayed during movement,
 - **Displays**
     
-    1. ######States          
-        - displays the requested feed speed and the real speed provided by Grbl with 'Lcd',  
-        - also displays the states of the units, mode of travel, the work plan, the coordinate system in progress ...  
-         ![State display](https://github.com/LETARTARE/GCV/raw/Images/4.x/stateDisplay.png)  
-        - display coolant state and last spindle speed,  
-         ![State spindle](https://github.com/LETARTARE/GCV/raw/Images/4.x/stateSpindle.png)  
-        - display machine positions, work positions with 'Lcd'  
-        ![Positions display](https://github.com/LETARTARE/GCV/raw/Images/4.x/positionsDisplay.png)  
+    1. ######States
+        - displays the requested feed speed and the real speed provided by Grbl with 'Lcd',
+        - also displays the states of the units, mode of travel, the work plan, the coordinate system in progress ...
+         ![State display](https://github.com/LETARTARE/GCV/raw/Images/4.x/stateDisplay.png)
+        - display coolant state and last spindle speed,
+         ![State spindle](https://github.com/LETARTARE/GCV/raw/Images/4.x/stateSpindle.png)
+        - display machine positions, work positions with 'Lcd'
+        ![Positions display](https://github.com/LETARTARE/GCV/raw/Images/4.x/positionsDisplay.png)
     2. ######Control emission
-        - a countdown of working time to track its progress        
+        - a countdown of working time to track its progress
           ![CountDown State](https://github.com/LETARTARE/GCV/raw/Images/4.x/countDownState.png)
         - a button **Scan status** gives the state of the scan status Grbl and if it is active indicates the scanning period
         - two visual provide an estimate of the total duration and the estimated time remaining 
-        - a toggle button to **pause** sending gcode file at the end of the current line, will send to 'Grbl', and **resume** sending,  
-        - a button **...End** immediate ending allows forced to abandon the emissions controls,        
-            ![Control end](https://github.com/LETARTARE/GCV/raw/Images/4.x/controlEnd.png)  
-    3. ######Consoles ('Receive', 'File', 'Code')       
+        - a toggle button to **pause** sending gcode file at the end of the current line, will send to 'Grbl', and **resume** sending,
+        - a button **...End** immediate ending allows forced to abandon the emissions controls,
+   
+          	![Control end](https://github.com/LETARTARE/GCV/raw/Images/4.x/controlEnd.png)
+		
+    3. ######Consoles ('Receive', 'File', 'Code')
         
-        - *Receive*  
-            ![Receive](https://github.com/LETARTARE/GCV/raw/Images/4.x/receiveConsole.png)  
-           - receives all operating messages during use and especially displays lines executed by Grbl when sending file  
-          -  also allows you to send commands to Grbl by the buttons on the top right  
-       - *File*  
-       		- **is used nenu**
+        - *Receive*
+        
+            ![Receive](https://github.com/LETARTARE/GCV/raw/Images/4.x/receiveConsole.png)
+           - receives all operating messages during use and especially displays lines executed by Grbl when sending file
+          -  also allows you to send commands to Grbl by the buttons on the top right
+       - *File* 
+       		- *Is used nenu*
+       		
        		![Load file to Edit](https://github.com/LETARTARE/GCV/raw/Images/4.x/loadFileToEdit.png)
+			- *Editor*
 
-            ![File](https://github.com/LETARTARE/GCV/raw/Images/4.x/fileConsole.png) 
+            ![File](https://github.com/LETARTARE/GCV/raw/Images/4.x/fileConsole.png)
            - edit, save, search the text for the console 'File', 
 			- with the ability to copy,
         	- delete text part,
         	- delete the selected (or all) text,
-        	- print the selected (or all) 
+        	- print the selected (or all)
         	
        - *Code*  
-	       - **Load a file**
-	       ![Load file](https://github.com/LETARTARE/GCV/raw/Images/4.x/loadFile.png)  
-			- **Sending file**
-            ![Sending](https://github.com/LETARTARE/GCV/raw/Images/4.x/sendingConsole.png)  
+	       - *Load a file*
+	       ![Load file](https://github.com/LETARTARE/GCV/raw/Images/4.x/loadFile.png)
+			- *Sending file*
+            ![Sending](https://github.com/LETARTARE/GCV/raw/Images/4.x/sendingConsole.png)
             
-              - receives at the beginning all the *numbered* lines to be sent from the file 
+              - receives at the beginning all the *numbered* lines to be sent from the file
               - during the show highlighted brand commonly issued online
               - a visual to center the course on three criteria:
 					* emitted on line
 					* on the treated online
 					* on any line
-           - **Animation 3D** (Animate pressed) 
-	           ![Animation](https://github.com/LETARTARE/GCV/raw/Images/4.x/animateFile.png)  
+           - *Animation 3D (Animate pressed)*
+	           ![Animation](https://github.com/LETARTARE/GCV/raw/Images/4.x/animateFile.png)
                  - use XYZ axes
                  - regardless of the connection :
                  - when loading a file, you can read its contents in the console 'Sending', which will launch the manual or automatic animation,
-                 - during animation  
+                 - during animation
                   - in manual mode, the selection of a line indicates its position in the 3D view  you can use the mouse to select a line of code or the navigation buttons or sliders keyboard arrows,
                     - in automatic mode (Run pressed) you can adjust the period of the animation
         
@@ -121,7 +126,6 @@
 			- the checkbox on the left choose the values to display
 				- **unchecked** -> system offset : **W** -> write to Grbl
 				- **checked** -> Xw Yw Zw Tw parameters : **G5N** -> sends the command
-					
 
 - **Options GCV**
     - options  
@@ -132,7 +136,7 @@
 		- Now if **program end** does not exist, GCV adds a **'M30'** after the last line of g-code
 		- In this version the most unrecognized commands are commented out (...) and (M6) also
 		- It is recommended not to use the increase in 3D visualization, because currently it slows down the execution speed of large files : *you have a progress bar and two estimates of duration that replace*
-		-  ...
+		- ...
 		- All these options are saved at the end of session
 
 - **Help code**
@@ -141,17 +145,17 @@
 	- the blue texts are links that call your Internet browser
 
 - **Help errors**
-    - help errors  
+    - help errors
         ![Help cerrors](https://github.com/LETARTARE/GCV/raw/Images/4.x/helpErrors.png)
 	- the blue texts are links that call your Internet browser
     
 - **Help LinuxCnc**
-    - help LinuxCnc  
+    - help LinuxCnc
         ![Help LinuxCNc](https://github.com/LETARTARE/GCV/raw/Images/4.x/helpLinuxCnc.png)
 	- the blue texts are links that call your Internet browser
 
 - **Translation**
-    - only French  
+    - only French
         ![Translation](https://github.com/LETARTARE/GCV/raw/Images/4.x/translationFrench.png)
 		- All texts as well as aid have been translated except the section on 'LinuxCNC'
 	- You can in 'Options GCV' impose always have the text in English
