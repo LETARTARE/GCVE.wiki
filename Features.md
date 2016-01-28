@@ -84,6 +84,7 @@
 
 	       ![Load file](https://github.com/LETARTARE/GCV/raw/Images/4.x/loadFile.png)
 			- *Sending file*
+
                ![Sending](https://github.com/LETARTARE/GCV/raw/Images/4.x/sendingConsole.png)
             
               - receives at the beginning all the *numbered* lines to be sent from the file
