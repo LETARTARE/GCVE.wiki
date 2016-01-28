@@ -12,7 +12,7 @@
 	   * **simple** : call-response (used in 'Sending' mode)  
 	   
 - **Axes** 
-    - 3 axes X, Y, Z with Grbl 0.9i and 0.9j,
+    - 3 axes X, Y, Z with Grbl > 1.0,
     - also the use of four axes is now provided for _**testing**_  (A, B, C, U, V, W choice).
 
 	![Fourth axis](https://github.com/LETARTARE/GCV/raw/Images/4.x/fourthAxe.png)
