@@ -32,12 +32,14 @@
     - each axes has an adjustable feed rate according to the maximum value of Grbl, can be adjusted finely by keyboard keys,
     - two minimum and maximum buttons are available for each axis,
     - each axis can be controlled from the keyboard
+
 	![Jog key](https://github.com/LETARTARE/GCV/raw/Images/4.x/keys6Jog.png) 
     - homing and standby new button for all axes
     - three buttons allow positions defined by the user (H1, H2, OP=origin workpiece )
     - the instantaneous speed is displayed during movement,
+
 - **Displays**
-    1. ######States
+    1.  ######States
         - displays the requested feed speed and the real speed provided by Grbl with 'Lcd',
         - also displays the states of the units, mode of travel, the work plan, the coordinate system in progress ...
          ![State display](https://github.com/LETARTARE/GCV/raw/Images/4.x/stateDisplay.png)
