@@ -66,7 +66,7 @@
         - *Receive*
         
             ![Receive](https://github.com/LETARTARE/GCV/raw/Images/4.x/receiveConsole.png)
-           - receives all operating messages during use and especially displays lines executed by Grbl when sending file
+           - receives all operating messages during use
           -  also allows you to send commands to Grbl by the buttons on the top right
        - *File* 
        		- *Is used nenu*
