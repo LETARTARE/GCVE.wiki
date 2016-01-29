@@ -82,7 +82,7 @@
        - *Code*  
 	       - *Load a file*
 
-	       ![Load file](https://github.com/LETARTARE/GCV/raw/Images/4.x/loadFile.png)
+	         ![Load file](https://github.com/LETARTARE/GCV/raw/Images/4.x/loadFile.png)
 			- *Sending file*
 
                ![Sending](https://github.com/LETARTARE/GCV/raw/Images/4.x/sendingConsole.png)
