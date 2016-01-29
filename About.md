@@ -25,7 +25,6 @@ it is **strongly recommended** to compile Grbl with two options file 'config.h' 
     #define REPORT_REALTIME_RATE (line 121)
     
 - If you do not set *REPORT\_REALTIME\_RATE* you will see the requested speed from code but not the instantaneous speed,
-
 ![Start GCV](https://github.com/LETARTARE/GCV/raw/Images/4.x/useRealSpeedRate.png)
 
 - If you do not set *USE\_LINE\_NUMBERS* you will not see the movements executed lines of code in the console 'Code' and will only see the lines emitted in the console 'Code'.
