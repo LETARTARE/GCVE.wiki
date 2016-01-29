@@ -115,6 +115,7 @@
 	   - display axes oriented,
 	   - display a grid in the XY plane,
 	   - choice of viewing lines G0, G1.
+	   - with the help of the mouse you can have an estimate of the 3D position using the button 'shift'
 - **Settings Grbl**
     - settings  
         ![Settings Grbl](https://github.com/LETARTARE/GCV/raw/Images/4.x/settingsGrbl.png)
