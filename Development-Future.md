@@ -1,6 +1,7 @@
 _This page is intended to be a central place where GCV future development path of features are listed. Feel free to discuss and place any insightful comments into the 'Issues' messaging board._
 
 - During the emission a file to adjust the speed of real-time advance
+- Create breakpoint in the list of gcode
 - Print only incorrect lines of gcode
 - Improve the manual movement by keyboard
 - M6 tool change
