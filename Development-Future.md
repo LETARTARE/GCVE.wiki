@@ -9,6 +9,6 @@ _This page is intended to be a central place where GCV future development path o
 - Propose a 2D view if the file is 2D
 - Change the **creation of 3D** objects to gain in display speed
 	- Adjust the 3D view for 4 axes
-- Adapt '**log4qt**' with qt5.5.0
+- Adapt '**log4qt**' with qt5.6.0
 
 
