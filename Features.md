@@ -13,7 +13,7 @@
   * connection standby time, adjustable in the options,
   * automatic opening of the last open serial port, adjustable in the options,
   * shows the states of the connection: closed, opened, connected.
-  * automatically detects the connection and disconnection of the USB cable Grbl
+  * automatically detects the connection and disconnection of the USB cable Grbl(not CH340)
   * to send a sequence of  'gcode' lines to Grbl, GCV offers two way dialog :
 	   * **anticipated** : reflects the RX buffer state (used in 'Check' mode)
 	   * **simplified** : call-response (used in 'Sending' mode)  
@@ -36,6 +36,7 @@
 	![Jog key](https://github.com/LETARTARE/GCV/raw/Images/4.x/keys6Jog.png) 
     - homing and standby new button for all axes
     - two buttons allow positions defined by the user (H1, H2)
+    -  buttons Z, XY (Mag) allow to go to the preset position Mag
     - the instantaneous speed is displayed during movement,
 
 - **Displays**
@@ -95,7 +96,8 @@
 					* emitted on line
 					* on the treated online
 					* on any line
-           - *Animation 3D (Animate pressed)*
+			- *Animation 3D (Animate pressed)*
+         
 	           ![Animation](https://github.com/LETARTARE/GCV/raw/Images/4.x/animateFile.png)
                  - use XYZ axes
                  - regardless of the connection :
@@ -125,7 +127,7 @@
 		**GCV uses the same unit as the unit's report Grbl**
 			- If the box 'report inches' is **checked**: GCV uses inches
 			- If the box 'report inches' is **unchecked**: GCV uses **millimeters**
-			- Any other combination possible
+			- Any other combination is impossible
 
 - **Parameters Grbl**
     - parameters  
