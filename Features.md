@@ -35,7 +35,7 @@
 
 	![Jog key](https://github.com/LETARTARE/GCV/raw/Images/4.x/keys6Jog.png) 
     - homing and standby new button for all axes
-    - three buttons allow positions defined by the user (H1, H2, OP=origin workpiece )
+    - two buttons allow positions defined by the user (H1, H2)
     - the instantaneous speed is displayed during movement,
 
 - **Displays**
