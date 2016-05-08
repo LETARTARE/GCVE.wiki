@@ -13,7 +13,7 @@
   * connection standby time, adjustable in the options,
   * automatic opening of the last open serial port, adjustable in the options,
   * shows the states of the connection: closed, opened, connected.
-  * automatically detects the connection and disconnection of the USB cable Grbl(not CH340)
+  * automatically detects the connection and disconnection of the USB cable Grbl (not CH340!)
   * to send a sequence of  'gcode' lines to Grbl, GCV offers two way dialog :
 	   * **anticipated** : reflects the RX buffer state (used in 'Check' mode)
 	   * **simplified** : call-response (used in 'Sending' mode)  
