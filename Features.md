@@ -52,6 +52,7 @@
         - display machine positions, work positions with 'Lcd'
         - on the left indicators that indicate the status of the door and the position sensors
         ![Positions display](https://github.com/LETARTARE/GCV/raw/Images/4.x/positionsDisplay.png)
+		- in manual mode the **'mm'** red button toggles 'mm' <-> 'inch'
     2. ######Control emission
         - a countdown of working time to track its progress
           ![CountDown State](https://github.com/LETARTARE/GCV/raw/Images/4.x/countDownState.png)
@@ -128,6 +129,7 @@
 			- If the box 'report inches' is **checked**: GCV uses inches
 			- If the box 'report inches' is **unchecked**: GCV uses **millimeters**
 			- Any other combination is impossible
+		
 
 - **Parameters Grbl**
     - parameters  
