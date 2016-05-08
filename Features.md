@@ -15,14 +15,14 @@
   * shows the states of the connection: closed, opened, connected.
   * automatically detects the connection and disconnection of the USB cable Grbl
   * to send a sequence of  'gcode' lines to Grbl, GCV offers two way dialog :
-	   * **anticipation** : reflects the RX buffer state (used in 'Check' mode)
-	   * **simple** : call-response (used in 'Sending' mode)  
+	   * **anticipated** : reflects the RX buffer state (used in 'Check' mode)
+	   * **simplified** : call-response (used in 'Sending' mode)  
 	   
 - **Axes** 
     - 3 axes X, Y, Z with Grbl >= 1.0,
     - also the use of fourth axe is now provided for _**testing**  (A, B, C, U, V, W choice).
 
-	![Fourth axis](https://github.com/LETARTARE/GCV/raw/Images/4.x/fourthAxe.png)
+	![Fourth axis](https://github.com/LETARTARE/GCV/raw/Images/4.x/fourthAxis.png)
 - **Manual command (Jog)**
 
     ![Jog display](https://github.com/LETARTARE/GCV/raw/Images/4.x/jog3Display.png)
