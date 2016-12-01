@@ -19,6 +19,8 @@ GCV was rewritten 80%. It still uses
 
 but the software release is currently only for **Win32**.
 #### *Anyone who can work on another system is welcome*.
+Maybe a MacOS X support ?
+
   - global view after connection to Grbl
  
     ![GCV-16.05](https://github.com/LETARTARE/GCV/raw/Images/4.x/GCV-qt5-win32.png)
