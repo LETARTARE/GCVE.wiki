@@ -17,7 +17,7 @@ GCV was rewritten 80%. It still uses
 - the [**Qt framework**](https://www.qt.io/download-open-source/#section-2) (**5.6.1**),  
 - the library [**QGlViewer**](http://libqglviewer.com/) (**2.64**) based on Qt for 3D visualization,  
 
-but the software release is currently only for **Win32**.
+but the software release is currently only for **Win32 (Vista)**.
 #### *Anyone who can work on another system is welcome*.
 Maybe a MacOS X support ?
 
