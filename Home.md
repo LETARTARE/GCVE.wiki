@@ -2,7 +2,7 @@ _Welcome to the GCV wiki!  Please feel free to modify these pages to help keep G
 
 **All texts have been translated by 'GOOGLE'.**
 
-###About GCV 16.06
+### About GCV 16.06 ###
 
 GCV (Grbl Controller Visualizer) is a free, open source for controlling the motion of machines that move through **[Grbl](https://github.com/grbl/grbl)**
 
