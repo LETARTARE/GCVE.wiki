@@ -22,7 +22,7 @@ but the software release is currently only for **Win32 (Vista)**.
 
   - global view after connection to Grbl
  
-    ![GCV-16.05](https://github.com/LETARTARE/GCV/raw/Images/4.x/GCV-qt5-win32.png)
+    ![GCV-17.05](https://github.com/LETARTARE/GCV/raw/Images/4.x/GCV-qt5-win32.png)
     
 He currently works only since the version **Grbl 1.1 ...**.  
 
