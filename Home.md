@@ -24,6 +24,6 @@ but the software release is currently only for **Win32 (Vista)**.
  
     ![GCV-16.05](https://github.com/LETARTARE/GCV/raw/Images/4.x/GCV-qt5-win32.png)
     
-He currently works only since the version **Grbl 0.9i ...**.  
+He currently works only since the version **Grbl 1.1 ...**.  
 
 
