@@ -17,7 +17,7 @@ GCV was rewritten 80%. It still uses
 - the [**Qt framework**](https://www.qt.io/download-open-source/#section-2) (**5.9.6**),  
 - the library [**QGlViewer**](http://libqglviewer.com/) (**2.64**) based on Qt for 3D visualization,  
 
-the software release is currently for **Win32 (Vista)** and for **Linux (Poensuse-Leap-42.3)**.
+the software release is currently for **Win32 (Vista)** and for **Linux (Opensuse-Leap-42.3)**.
 #### *Anyone who can work on another system is welcome*.
 
   - global view after connection to Grbl
