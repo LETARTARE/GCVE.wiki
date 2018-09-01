@@ -2,7 +2,7 @@ _Welcome to the GCV wiki!  Please feel free to modify these pages to help keep G
 
 **All texts have been translated by 'GOOGLE'.**
 
-### About GCV 17.xx
+### About GCV 18.xx
 
 GCV (Grbl Controller Visualizer) is a free, open source for controlling the motion of machines that move through **[Grbl](https://github.com/grbl/grbl)**
 
@@ -14,10 +14,10 @@ I also want to mention **[Kosme](https://github.com/kosme/GrblHoming)** which wa
 
 GCV was rewritten 80%. It still uses  
 
-- the [**Qt framework**](https://www.qt.io/download-open-source/#section-2) (**5.9.0**),  
-- the library [**QGlViewer**](http://libqglviewer.com/) (**2.70**) based on Qt for 3D visualization,  
+- the [**Qt framework**](https://www.qt.io/download-open-source/#section-2) (**5.9.6**),  
+- the library [**QGlViewer**](http://libqglviewer.com/) (**2.64**) based on Qt for 3D visualization,  
 
-but the software release is currently only for **Win32 (Vista)**.
+the software release is currently for **Win32 (Vista)** and for **Linux (Poensuse-Leap-42.3)**.
 #### *Anyone who can work on another system is welcome*.
 
   - global view after connection to Grbl
