@@ -22,7 +22,7 @@
     - 4 axes X, Y, Z, Q with GrblQ >= 1.1,
     - also the use of fourth axe is now provided for _**testing**  (A, B, C choice).
 
-	!Options GCV](https://github.com/LETARTARE/GCV/raw/Images/19.x/gcvTravelAndAxes.png)
+	![GCV axes](https://github.com/LETARTARE/GCV/raw/Images/19.x/gcvTravelAndAxes.png)
 - **Manual command (Jog)**
 
     ![Jog display](https://github.com/LETARTARE/GCV/raw/Images/19.x/jogLinearsDisplay.png)
