@@ -27,8 +27,7 @@
 
     ![Jog display](https://github.com/LETARTARE/GCV/raw/Images/19.x/jogLinearsDisplay.png)
 	- linear axes 
-
-	![Jog display](https://github.com/LETARTARE/GCV/raw/Images/19.x/jogRotativeDisplay.png)
+    ![Jog display](https://github.com/LETARTARE/GCV/raw/Images/19.x/jogRotativeDisplay.png)
 	- rotative axis 
 
     - manual controls axes (jog) are grouped next to the display positions
