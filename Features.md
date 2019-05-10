@@ -101,7 +101,8 @@
 					* on the treated online
 					* on any line
 					 
-- **Animation 3D**         
+- **Animation 3D**
+         
 	 ![Animation](https://github.com/LETARTARE/GCV/raw/Images/19.x/animateFile.png)
 	- Animattion mode (Animate selected)  
       - use XYZQ axes
@@ -173,7 +174,7 @@
 
 - **Translation**
     - only French
-        ![Translation](https://github.com/LETARTARE/GCV/raw/Images/4.x/translationFrench.png)
+        ![Translation](https://github.com/LETARTARE/GCV/raw/Images/19.x/translationFrench.png)
 		- All texts as well as aid have been translated except the section on 'LinuxCNC'
 	- You can in 'Options GCV' impose always have the text in English
 
