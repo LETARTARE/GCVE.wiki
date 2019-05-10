@@ -26,20 +26,20 @@
 - **Manual command (Jog)**
 
     ![Jog display](https://github.com/LETARTARE/GCV/raw/Images/19.x/jogLinearsDisplay.png)
+	- linear axes 
+
+	![Jog display](https://github.com/LETARTARE/GCV/raw/Images/19.x/jogRotativeDisplay.png)
+	- rotative axis 
 
     - manual controls axes (jog) are grouped next to the display positions
     - the incremental value step manual controls is defined by a slide and a display, can be adjusted finely by keyboard keys,
     - each axes has an adjustable feed rate according to the maximum value of Grbl, can be adjusted finely by keyboard keys,
     - two minimum and maximum buttons are available for each axis,
-    - each axis can be controlled from the keyboard
-
-	![Jog display](https://github.com/LETARTARE/GCV/raw/Images/19.x/jogRotativeDisplay.png)
-
-	- rotative axis 
+    - each axis can be controlled from the keyboard	
 
 	![Jog key](https://github.com/LETARTARE/GCV/raw/Images/19.x/keys6Jog.png) 
     - homing and standby new button for all axes
-    - two buttons allow positions defined by the user (H1, H2)
+    - two buttons allow positions defined by the user (M1, M2)
     -  buttons Z, XY (Mag) allow to go to the preset position Mag
     - the instantaneous speed is displayed during movement,
 
