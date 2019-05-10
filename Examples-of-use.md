@@ -22,8 +22,7 @@
 
 - Button **'RST'** resets all coordinate systems offsets and G28, G30
 
-
-- ####Coordinates systems ####
+#### Coordinates systems ####
 	
 	**XYZT** represent :
 
