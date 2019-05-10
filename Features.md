@@ -20,7 +20,7 @@
 	   
 - **Axes** 
     - 4 axes X, Y, Z, Q with GrblQ >= 1.1,
-    - also the use of fourth axe is now provided for _**testing**  (A, B, C choice).
+    - also the use of fourth axis is now provided for _**testing**  (A, B, C choice).
 
 	![GCV axes](https://github.com/LETARTARE/GCV/raw/Images/19.x/gcvTravelAndAxes.png)
 - **Manual command (Jog)**
