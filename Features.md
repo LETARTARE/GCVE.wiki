@@ -101,7 +101,7 @@
 					* on the treated online
 					* on any line
 					 
-- **Animation 3D **         
+- **Animation 3D**         
 	 ![Animation](https://github.com/LETARTARE/GCV/raw/Images/19.x/animateFile.png)
 	- Animattion mode (Animate selected)  
       - use XYZQ axes
