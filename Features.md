@@ -44,7 +44,7 @@
 
 - **Displays**
 
-    1. ######States
+    - *States*
 
         - displays the requested feed speed and the real speed provided by Grbl with 'Lcd',
         - also displays the states of the units, mode of travel, the work plan, the coordinate system in progress ...
@@ -56,7 +56,7 @@
         - on the left indicators that indicate the status of the door and the position sensors
         ![Positions display](https://github.com/LETARTARE/GCV/raw/Images/19.x/positionsDisplay.png)
 		- in manual mode the **'mm'** red button toggles 'mm' <-> 'inch'
-    2. ######Control emission
+    - *Control emission*
         - a countdown of working time to track its progress
           ![CountDown State](https://github.com/LETARTARE/GCV/raw/Images/19.x/countDownState.png)
         - a button **Scan status** gives the state of the scan status Grbl and if it is active indicates the scanning period
@@ -66,7 +66,7 @@
    
           	![Control end](https://github.com/LETARTARE/GCV/raw/Images/19.x/controlEnd.png)
 		
-    3. ######Consoles ('Receive', 'File', 'Code')
+    - *Consoles ('Receive', 'File', 'Code')*
         
         - *Receive*
         
@@ -124,6 +124,7 @@
 	   - display a grid in the XY plane,
 	   - choice of viewing lines G0, G1.
 	   - with the help of the mouse you can have an estimate of the 3D position using the button 'shift'
+	  
 - **Settings Grbl**
     - settings  
         ![Settings Grbl](https://github.com/LETARTARE/GCV/raw/Images/19.x/settingsGrbl.png)
