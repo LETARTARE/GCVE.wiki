@@ -2,10 +2,6 @@
 
 ![Start GCV](https://github.com/LETARTARE/GCV/raw/Images/19.x/serialPortClosed.png)
 
-## Opened ##
-
-![Start GCV](https://github.com/LETARTARE/GCV/raw/Images/19.x/serialPortOpened.png)
-
 ## Connected ##
 
 ![Connected to Grbl 115200 bauds COM5](https://github.com/LETARTARE/GCV/raw/Images/4.x/serialPortConnected.png)
