@@ -14,7 +14,7 @@
 
 ![Connected : display panel](https://github.com/LETARTARE/GCV/raw/Images/19.x/panelDisplayafterConnecting.png)
 
-## Parameters ##
+## Grbl Parameters ##
 ![Grbl Parameters](https://github.com/LETARTARE/GCV/raw/Images/19.x/parametersGrbl.png)
 
 - The buttons **'R'** Grbl sends to the respective commands of different groups and then displays the results
