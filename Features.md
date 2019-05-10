@@ -33,6 +33,10 @@
     - two minimum and maximum buttons are available for each axis,
     - each axis can be controlled from the keyboard
 
+	![Jog display](https://github.com/LETARTARE/GCV/raw/Images/19.x/jogRotativeDisplay.png)
+
+	- rotative axis 
+
 	![Jog key](https://github.com/LETARTARE/GCV/raw/Images/19.x/keys6Jog.png) 
     - homing and standby new button for all axes
     - two buttons allow positions defined by the user (H1, H2)
