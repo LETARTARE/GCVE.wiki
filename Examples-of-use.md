@@ -9,6 +9,9 @@
 ## Connected ##
 
 ![Connected to Grbl 115200 bauds COM5](https://github.com/LETARTARE/GCV/raw/Images/4.x/serialPortConnected.png)
+
+## After connecting ##
+
 ![Connected : console 'Receive'](https://github.com/LETARTARE/GCV/raw/Images/19.x/afterConnecting.png)
 
 ## Display connected ##
