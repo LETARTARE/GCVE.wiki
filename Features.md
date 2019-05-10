@@ -100,15 +100,17 @@
 					* emitted on line
 					* on the treated online
 					* on any line
-			- *Animation 3D (Animate pressed)*
+					 
+- **Animation 3D (Animate selected)**
          
-	           ![Animation](https://github.com/LETARTARE/GCV/raw/Images/4.x/animateFile.png)
-                 - use XYZ axes
-                 - regardless of the connection :
-                 - when loading a file, you can read its contents in the console 'Code', which will launch the manual or automatic animation,
-                 - during animation
-                  - in manual mode, the selection of a line indicates its position in the 3D view  you can use the mouse to select a line of code or the navigation buttons or sliders keyboard arrows,
-                    - in automatic mode (Run pressed) you can adjust the period of the animation
+	   ![Animation](https://github.com/LETARTARE/GCV/raw/Images/4.x/animateFile.png)
+
+       - use XYZ axes
+       - regardless of the connection :
+       - when loading a file, you can read its contents in the console 'Code', which will launch the manual or automatic animation,
+       - during animation
+        - in manual mode, the selection of a line indicates its position in the 3D view  you can use the mouse to select a line of code or the navigation buttons or sliders keyboard arrows,
+        - in automatic mode (Run pressed) you can adjust the period of the animation
         
 - **3D viewer**
     - Viewer3D  
