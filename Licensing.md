@@ -1,16 +1,16 @@
-##Licensing for GCV 18-xx :
+##Licensing for GCV 19-xx :
 
 ***
 ####_Note from the author:_
 
-_GCV 18-xx was developed under the "copy-left" **GPLv3 license**.
+_GCV 19-xx was developed under the "copy-left" **GPLv3 license**.
 While the strong interest was extremely humbling, it brought up some concerns about taking steps to protect GCV for the open-source community but to still allow use for entrepreneurs._
 
 ***
 
 GCV 18-xx is free software distributed under the terms of the GPLv3 license reproduced below (_See COPYING for more details._) GCV is certified open-source software, is not in the public domain, and its authors retain its copyright. 
 
-	GCV (tm) 18-xx  Copyright (c) 2014-2018 LETARTARE
+	GCV (tm) 19-xx  Copyright (c) 2014-2018 LETARTARE
 
   GCV is free software: you can redistribute it and/or modify
   it under the terms of the GNU General Public License as published by
