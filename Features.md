@@ -19,10 +19,10 @@
 	   * **simplified** : call-response (used in 'Sending' mode)  
 	   
 - **Axes** 
-    - 3 axes X, Y, Z with Grbl >= 1.0,
-    - also the use of fourth axe is now provided for _**testing**  (A, B, C, U, V, W choice).
+    - 4 axes X, Y, Z, Q with GrblQ >= 1.1,
+    - also the use of fourth axe is now provided for _**testing**  (A, B, C choice).
 
-	![Fourth axis](https://github.com/LETARTARE/GCV/raw/Images/19.x/optionsGCV.png)
+	!Options GCV](https://github.com/LETARTARE/GCV/raw/Images/19.x/gcvTravelAndAxes.png)
 - **Manual command (Jog)**
 
     ![Jog display](https://github.com/LETARTARE/GCV/raw/Images/19.x/jogLinearsDisplay.png)
