@@ -109,11 +109,11 @@
 
 	   - *Sending file*
 
-                 ![Sending](https://github.com/LETARTARE/GCV/raw/Images/19.x/sendingConsole.png)
+             ![Sending](https://github.com/LETARTARE/GCV/raw/Images/19.x/sendingConsole.png)
             
-                   - receives at the beginning all the *numbered* lines to be sent from the file
-                   - during the show highlighted brand commonly issued online
-                   - a visual to center the course on three criteria:
+              - receives at the beginning all the *numbered* lines to be sent from the file
+              - during the show highlighted brand commonly issued online
+              - a visual to center the course on three criteria:
 				* emitted on line
 				* on the treated online
 				* on any line
