@@ -88,9 +88,8 @@
 	- receives all operating messages during use
         -  also allows you to send commands to Grbl by the buttons on the top right
        
-    - *File* 
-       		
-	- *Is used nenu*
+    - *File*      		
+	 *Is used nenu*
        		
        		![Load file to Edit](https://github.com/LETARTARE/GCV/raw/Images/19.x/loadFileToEdit.png)
 
@@ -103,21 +102,21 @@
         - delete the selected (or all) text,
         - print the selected (or all)
         	
-   	- *Code*  
-	    - *Load a file*
+   - *Code*  
+	- *Load a file*
 
 	        ![Load file](https://github.com/LETARTARE/GCV/raw/Images/19.x/loadFile.png)
 
-		- *Sending file*
+	- *Sending file*
 
               ![Sending](https://github.com/LETARTARE/GCV/raw/Images/19.x/sendingConsole.png)
             
               - receives at the beginning all the *numbered* lines to be sent from the file
               - during the show highlighted brand commonly issued online
               - a visual to center the course on three criteria:
-					* emitted on line
-					* on the treated online
-					* on any line
+				* emitted on line
+				* on the treated online
+				* on any line
 					 
  **Animation 3D**         
 	![Animation](https://github.com/LETARTARE/GCV/raw/Images/19.x/animateFile.png)
