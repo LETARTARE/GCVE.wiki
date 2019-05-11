@@ -28,10 +28,7 @@
 	
 	![G5n Offset](https://github.com/LETARTARE/GCV/raw/Images/19.x/g5nOffsetG54.png)
 
-	- the value of the offset G5N for writing in Grbl
-	
-	![G5n work](https://github.com/LETARTARE/GCV/raw/Images/19.x/g5nWork.png)
-
+	- the value of the offset G5N for writing in Grbl	
 	- or the displacement value at the command G5N XYZT
 
 	- Button **'Rw'** will copy the current value of work in XYZ
