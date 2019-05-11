@@ -26,7 +26,7 @@
 	
 	**XYZT** represent :
 	
-	![G5n Offset](https://github.com/LETARTARE/GCV/raw/Images/19.x/g5nOffset.png)
+	![G5n Offset](https://github.com/LETARTARE/GCV/raw/Images/19.x/g5nOffsetG54.png)
 
 	- the value of the offset G5N for writing in Grbl
 	
