@@ -20,7 +20,7 @@ GCV was rewritten 80%. It still uses
 the software release is currently for **Win32 (Vista)** and for **Linux (Opensuse-Leap-42.3)**.
 #### *Anyone who can work on another system is welcome*.
 
-  - global view after connection to Grbl
+  - global view after connection to GrblQ with Q = 'A'
  
     ![GCV-19.05](https://github.com/LETARTARE/GCV/raw/Images/19.x/afterConnecting.png)
     
