@@ -55,7 +55,7 @@
    	
 		![State display](https://github.com/LETARTARE/GCV/raw/Images/19.x/stateDisplay.png)
      
- 	- display coolant state and last spindle speed,
+     - display coolant state and last spindle speed,
     
    		![State spindle](https://github.com/LETARTARE/GCV/raw/Images/19.x/stateSpindle.png)
     
@@ -64,33 +64,33 @@
    
 		![Positions display](https://github.com/LETARTARE/GCV/raw/Images/19.x/positionsDisplay.png)
   
-	- in manual mode the **'mm'** red button toggles 'mm' <-> 'inch'
+     - in manual mode the **'mm'** red button toggles 'mm' <-> 'inch'
     
 - *Control emission*
  
-       - a countdown of working time to track its progress
+    - a countdown of working time to track its progress
      
        ![CountDown State](https://github.com/LETARTARE/GCV/raw/Images/19.x/countDownState.png)
 
-       - a button **Scan status** gives the state of the scan status Grbl and if it is active indicates the scanning period
-       - two visual provide an estimate of the total duration and the estimated time remaining 
-       - a toggle button to **pause** sending gcode file at the end of the current line, will send to 'Grbl', and **resume** sending,
-       - a button **...End** immediate ending allows forced to abandon the emissions controls,
+    - a button **Scan status** gives the state of the scan status Grbl and if it is active indicates the scanning period
+    - two visual provide an estimate of the total duration and the estimated time remaining 
+    - a toggle button to **pause** sending gcode file at the end of the current line, will send to 'Grbl', and **resume** sending,
+    - a button **...End** immediate ending allows forced to abandon the emissions controls,
    
        	![Control end](https://github.com/LETARTARE/GCV/raw/Images/19.x/controlEnd.png)
 		
-  - *Consoles ('Receive', 'File', 'Code')*
+- *Consoles ('Receive', 'File', 'Code')*
         
-      - *Receive*
+    - *Receive*
         
         ![Receive](https://github.com/LETARTARE/GCV/raw/Images/19.x/receiveConsole.png)
            	
-		- receives all operating messages during use
+	- receives all operating messages during use
         -  also allows you to send commands to Grbl by the buttons on the top right
        
-	- *File* 
+    - *File* 
        		
-		- *Is used nenu*
+	- *Is used nenu*
        		
        		![Load file to Edit](https://github.com/LETARTARE/GCV/raw/Images/19.x/loadFileToEdit.png)
 
