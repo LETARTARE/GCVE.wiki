@@ -18,17 +18,24 @@
 	   * **anticipated** : reflects the RX buffer state (used in 'Check' mode)
 	   * **simplified** : call-response (used in 'Sending' mode)  
 	   
-- **Axes** 
-    - 4 axes X, Y, Z, Q with GrblQ >= 1.1,
-    - also the use of fourth axis is now provided for _**testing**  (A, B, C choice).
+  **Axes** 
 
-	![GCV axes](https://github.com/LETARTARE/GCV/raw/Images/19.x/gcvTravelAndAxes.png)
-- **Manual command (Jog)**
+   ![GCV axes](https://github.com/LETARTARE/GCV/raw/Images/19.x/gcvTravelAndAxes.png)
 
-    ![Jog display](https://github.com/LETARTARE/GCV/raw/Images/19.x/jogLinearsDisplay.png)
-	- linear axes 
-    ![Jog display](https://github.com/LETARTARE/GCV/raw/Images/19.x/jogRotativeDisplay.png)
-	- rotative axis 
+- 4 axes X, Y, Z, Q with GrblQ >= 1.1,
+- also the use of fourth axis is now provided  (A, B, C choice)
+
+	
+
+ **Manual command (Jog)**
+
+  ![Jog display](https://github.com/LETARTARE/GCV/raw/Images/19.x/jogLinearsDisplay.png)
+
+- linear axes 
+	
+   ![Jog display](https://github.com/LETARTARE/GCV/raw/Images/19.x/jogRotativeDisplay.png)
+
+- rotative axis 
 
     - manual controls axes (jog) are grouped next to the display positions
     - the incremental value step manual controls is defined by a slide and a display, can be adjusted finely by keyboard keys,
@@ -42,20 +49,21 @@
     -  buttons Z, XY (Mag) allow to go to the preset position Mag
     - the instantaneous speed is displayed during movement,
 
-- **Displays**
+ **Displays**
 
-    - *States*
+   - *States*
+      - displays the requested feed speed and the real speed provided by Grbl with 'Lcd',
+      - also displays the states of the units, mode of travel, the work plan, the coordinate system in progress ...
 
-        - displays the requested feed speed and the real speed provided by Grbl with 'Lcd',
-        - also displays the states of the units, mode of travel, the work plan, the coordinate system in progress ...
-
-         ![State display](https://github.com/LETARTARE/GCV/raw/Images/19.x/stateDisplay.png)
-        - display coolant state and last spindle speed,
-         ![State spindle](https://github.com/LETARTARE/GCV/raw/Images/19.x/stateSpindle.png)
-        - display machine positions, work positions with 'Lcd'
-        - on the left indicators that indicate the status of the door and the position sensors
-        ![Positions display](https://github.com/LETARTARE/GCV/raw/Images/19.x/positionsDisplay.png)
-		- in manual mode the **'mm'** red button toggles 'mm' <-> 'inch'
+     ![State display](https://github.com/LETARTARE/GCV/raw/Images/19.x/stateDisplay.png)
+     - display coolant state and last spindle speed,
+    
+     ![State spindle](https://github.com/LETARTARE/GCV/raw/Images/19.x/stateSpindle.png)
+     - display machine positions, work positions with 'Lcd'
+     - on the left indicators that indicate the status of the door and the position sensors
+        
+	![Positions display](https://github.com/LETARTARE/GCV/raw/Images/19.x/positionsDisplay.png)
+	- in manual mode the **'mm'** red button toggles 'mm' <-> 'inch'
     - *Control emission*
         - a countdown of working time to track its progress
           ![CountDown State](https://github.com/LETARTARE/GCV/raw/Images/19.x/countDownState.png)
@@ -101,10 +109,10 @@
 					* on the treated online
 					* on any line
 					 
-- **Animation 3D**
-         
-	 ![Animation](https://github.com/LETARTARE/GCV/raw/Images/19.x/animateFile.png)
-	- Animattion mode (Animate selected)  
+ **Animation 3D**         
+	![Animation](https://github.com/LETARTARE/GCV/raw/Images/19.x/animateFile.png)
+	
+- Animattion mode (Animate selected)  
       - use XYZQ axes
       - regardless of the connection :
       - when loading a file, you can read its contents in the console 'Code', which will launch the manual or automatic animation,
@@ -112,10 +120,11 @@
         - in manual mode, the selection of a line indicates its position in the 3D view  you can use the mouse to select a line of code or the navigation buttons or sliders keyboard arrows,
         - in automatic mode ('Do' pressed) you can adjust the period of the animation
         
-- **3D viewer**
-    - Viewer3D  
-    ![View 3D travel](https://github.com/LETARTARE/GCV/raw/Images/19.x/view3DTravel.png)
+**3D viewer**
+    
+   ![View 3D travel](https://github.com/LETARTARE/GCV/raw/Images/19.x/view3DTravel.png)
 
+- Viewer3D  
 	   - shows the movement of the virtual tool indicating the current position XYZ 
 	   - the scene may move using the mouse
 	   - a help button to explain the multiple possible actions on the drawing by utilsation keyboard and mouse,
@@ -127,9 +136,12 @@
 	   - choice of viewing lines G0, G1.
 	   - with the help of the mouse you can have an estimate of the 3D position using the button 'shift'
 	  
-- **Settings Grbl**
-    - settings  
-        ![Settings Grbl](https://github.com/LETARTARE/GCV/raw/Images/19.x/settingsGrbl.png)
+
+**Settings Grbl**
+    
+   ![Settings Grbl](https://github.com/LETARTARE/GCV/raw/Images/19.x/settingsGrbl.png)
+
+- settings  
 		- IMPORTANT a remark :
 		**GCV uses the same unit as the unit's report Grbl**
 			- If the box 'report inches' is **checked**: GCV uses inches
@@ -137,44 +149,60 @@
 			- Any other combination is impossible
 		
 
-- **Parameters Grbl**
-    - parameters  
-     ![Parameters Grbl](https://github.com/LETARTARE/GCV/raw/Images/19.x/parametersGrbl.png)
-		- the table '**Parameters**' lets you choose a coordinate system 'G5N'
+ **Parameters Grbl**    
+	
+   ![Parameters Grbl](https://github.com/LETARTARE/GCV/raw/Images/19.x/parametersGrbl.png)
+	
+- parameters 
+	- the table '**Parameters**' lets you choose a coordinate system 'G5N'
 			- the checkbox on the left choose the values to display
 				- **unchecked** -> system offset : **W** -> write to Grbl
 				- **checked** -> Xw Yw Zw Tw parameters : **G5N** -> sends the command
 
-- **Options GCV**
-    - options  
-        ![Options GCV](https://github.com/LETARTARE/GCV/raw/Images/19.x/optionsGCV.png)
-		-  Before you do anything, you must **set** the GCV behavior
-		-  For machining you must define the **origin point** of the workpiece in the Machine space
-		-  Also set the period of Grbl reports in ms [30..1000]
-		- Now if **program end** does not exist, GCV adds a **'M30'** after the last line of g-code
-		- In this version the most unrecognized commands are commented out (...) and (M6) also
-		- It is recommended not to use the increase in 3D visualization, because currently it slows down the execution speed of large files : *you have a progress bar and two estimates of duration that replace*
-		- ...
-		- All these options are saved at the end of session
+**Options GCV**
+  
+   ![Options GCV](https://github.com/LETARTARE/GCV/raw/Images/19.x/optionsGCV.png)
 
-- **Help code**
-    - help code  
-        ![Help code](https://github.com/LETARTARE/GCV/raw/Images/19.x/helpCode.png)
+- options  
+
+	-  Before you do anything, you must **set** the GCV behavior
+	-  For machining you must define the **origin point** of the workpiece in the Machine space
+	-  Also set the period of Grbl reports in ms [30..1000]
+	- Now if **program end** does not exist, GCV adds a **'M30'** after the last line of g-code
+	- In this version the most unrecognized commands are commented out (...) and (M6) also
+	- It is recommended not to use the increase in 3D visualization, because currently it slows down the execution speed of large files : *you have a progress bar and two estimates of duration that replace*
+	- ...
+	- All these options are saved at the end of session
+
+ **Help code**
+
+   ![Help code](https://github.com/LETARTARE/GCV/raw/Images/19.x/helpCode.png)
+
+- help code  
+
 	- the blue texts are links that call your Internet browser
 
-- **Help errors**
-    - help errors
-        ![Help cerrors](https://github.com/LETARTARE/GCV/raw/Images/19.x/helpErrors.png)
+**Help errors**
+  
+   ![Help cerrors](https://github.com/LETARTARE/GCV/raw/Images/19.x/helpErrors.png)
+
+- help errors
+
 	- the blue texts are links that call your Internet browser
     
-- **Help LinuxCnc**
-    - help LinuxCnc
-        ![Help LinuxCNc](https://github.com/LETARTARE/GCV/raw/Images/19.x/helpLinuxCnc.png)
+**Help LinuxCnc**
+ 
+   ![Help LinuxCNc](https://github.com/LETARTARE/GCV/raw/Images/19.x/helpLinuxCnc.png)
+
+- help LinuxCnc	
 	- the blue texts are links that call your Internet browser
 
-- **Translation**
-    - only French
-        ![Translation](https://github.com/LETARTARE/GCV/raw/Images/19.x/translationFrench.png)
-		- All texts as well as aid have been translated except the section on 'LinuxCNC'
+**Translation**
+
+- only French
+
+    ![Translation](https://github.com/LETARTARE/GCV/raw/Images/19.x/translationFrench.png)
+		
+	- All texts as well as aid have been translated except the section on 'LinuxCNC'
 	- You can in 'Options GCV' impose always have the text in English
 
