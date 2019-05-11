@@ -23,6 +23,10 @@ the software release is currently for **Win32 (Vista)** and for **Linux (Opensus
   - global view after connection to GrblQ with Q = 'A'
  
     ![GCV-19.05](https://github.com/LETARTARE/GCV/raw/Images/19.x/afterConnecting.png)
+
+  - and the begin log in an external console
+
+	![GCV-19.05](https://github.com/LETARTARE/GCV/raw/Images/19.x/externalLogBegin.png )
     
 He currently works only since the version **Grbl 1.1 ...**.  
 
