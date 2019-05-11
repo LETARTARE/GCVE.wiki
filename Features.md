@@ -110,7 +110,7 @@
  **Animation 3D**         
 	![Animation](https://github.com/LETARTARE/GCV/raw/Images/19.x/animateFile.png)
 	
-- Animattion mode (Animate selected)  
+- Animation mode (Animate selected)  
       - use XYZQ axes
       - regardless of the connection :
       - when loading a file, you can read its contents in the console 'Code', which will launch the manual or automatic animation,
