@@ -110,7 +110,7 @@
 
 		- *Sending file*
 
-               ![Sending](https://github.com/LETARTARE/GCV/raw/Images/19.x/sendingConsole.png)
+              ![Sending](https://github.com/LETARTARE/GCV/raw/Images/19.x/sendingConsole.png)
             
               - receives at the beginning all the *numbered* lines to be sent from the file
               - during the show highlighted brand commonly issued online
@@ -123,10 +123,10 @@
 	![Animation](https://github.com/LETARTARE/GCV/raw/Images/19.x/animateFile.png)
 	
 - Animation mode (Animate selected)  
-      - use XYZQ axes
-      - regardless of the connection :
-      - when loading a file, you can read its contents in the console 'Code', which will launch the manual or automatic animation,
-      - during animation
+     - use XYZQ axes
+     - regardless of the connection :
+     - when loading a file, you can read its contents in the console 'Code', which will launch the manual or automatic animation,
+     - during animation
         - in manual mode, the selection of a line indicates its position in the 3D view  you can use the mouse to select a line of code or the navigation buttons or sliders keyboard arrows,
         - in automatic mode ('Do' pressed) you can adjust the period of the animation
         
@@ -135,16 +135,16 @@
    ![View 3D travel](https://github.com/LETARTARE/GCV/raw/Images/19.x/view3DTravel.png)
 
 - Viewer3D  
-	   - shows the movement of the virtual tool indicating the current position XYZ 
-	   - the scene may move using the mouse
-	   - a help button to explain the multiple possible actions on the drawing by utilsation keyboard and mouse,
-	   - you can see it or not the box limits the drawing and the Grbl travel ,
-	   - selecting a virtual tool among several,
-	   - different views are available by buttons,
-	   - display axes oriented,
-	   - display a grid in the XY plane,
-	   - choice of viewing lines G0, G1.
-	   - with the help of the mouse you can have an estimate of the 3D position using the button 'shift'
+	  - shows the movement of the virtual tool indicating the current position XYZ 
+	  - the scene may move using the mouse
+	  - a help button to explain the multiple possible actions on the drawing by utilsation keyboard and mouse,
+	  - you can see it or not the box limits the drawing and the Grbl travel ,
+	  - selecting a virtual tool among several,
+	  - different views are available by buttons,
+	  - display axes oriented,
+	  - display a grid in the XY plane,
+	  - choice of viewing lines G0, G1.
+	  - with the help of the mouse you can have an estimate of the 3D position using the button 'shift'
 	  
 
 **Settings Grbl**
@@ -154,9 +154,9 @@
 - settings  
 		- IMPORTANT a remark :
 		**GCV uses the same unit as the unit's report Grbl**
-			- If the box 'report inches' is **checked**: GCV uses inches
-			- If the box 'report inches' is **unchecked**: GCV uses **millimeters**
-			- Any other combination is impossible
+		- If the box 'report inches' is **checked**: GCV uses inches
+		- If the box 'report inches' is **unchecked**: GCV uses **millimeters**
+		- Any other combination is impossible
 		
 
  **Parameters Grbl**    
@@ -165,9 +165,9 @@
 	
 - parameters 
 	- the table '**Parameters**' lets you choose a coordinate system 'G5N'
-			- the checkbox on the left choose the values to display
-				- **unchecked** -> system offset : **W** -> write to Grbl
-				- **checked** -> Xw Yw Zw Tw parameters : **G5N** -> sends the command
+	- the checkbox on the left choose the values to display
+	- **unchecked** -> system offset : **W** -> write to Grbl
+	- **checked** -> Xw Yw Zw Tw parameters : **G5N** -> sends the command
 
 **Options GCV**
   
