@@ -39,5 +39,5 @@
 ![a Break point](https://github.com/LETARTARE/GCV/raw/Images/19.x/abreakPoint.png)
 
 - a breakpoint in a inches code 
-- push 'Pause' button for run
+- push 'Resume' button for run
 
