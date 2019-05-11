@@ -23,9 +23,7 @@
    ![GCV axes](https://github.com/LETARTARE/GCV/raw/Images/19.x/gcvTravelAndAxes.png)
 
 - 4 axes X, Y, Z, Q with GrblQ >= 1.1,
-- also the use of fourth axis is now provided  (A, B, C choice)
-
-	
+- also the use of fourth axis is now provided  (A, B, C choice)	
 
  **Manual command (Jog)**
 
@@ -33,7 +31,7 @@
 
 - linear axes 
 	
-   ![Jog display](https://github.com/LETARTARE/GCV/raw/Images/19.x/jogRotativeDisplay.png)
+  ![Jog display](https://github.com/LETARTARE/GCV/raw/Images/19.x/jogRotativeDisplay.png)
 
 - rotative axis 
 
@@ -55,10 +53,10 @@
       - displays the requested feed speed and the real speed provided by Grbl with 'Lcd',
       - also displays the states of the units, mode of travel, the work plan, the coordinate system in progress ...
 
-     ![State display](https://github.com/LETARTARE/GCV/raw/Images/19.x/stateDisplay.png)
+    ![State display](https://github.com/LETARTARE/GCV/raw/Images/19.x/stateDisplay.png)
      - display coolant state and last spindle speed,
     
-     ![State spindle](https://github.com/LETARTARE/GCV/raw/Images/19.x/stateSpindle.png)
+    ![State spindle](https://github.com/LETARTARE/GCV/raw/Images/19.x/stateSpindle.png)
      - display machine positions, work positions with 'Lcd'
      - on the left indicators that indicate the status of the door and the position sensors
         
