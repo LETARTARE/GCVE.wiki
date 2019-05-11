@@ -52,51 +52,63 @@
    - *States*
       - displays the requested feed speed and the real speed provided by Grbl with 'Lcd',
       - also displays the states of the units, mode of travel, the work plan, the coordinate system in progress ...
-
-   ![State display](https://github.com/LETARTARE/GCV/raw/Images/19.x/stateDisplay.png)
-      - display coolant state and last spindle speed,
+   	
+		![State display](https://github.com/LETARTARE/GCV/raw/Images/19.x/stateDisplay.png)
+     
+ 	- display coolant state and last spindle speed,
     
-   ![State spindle](https://github.com/LETARTARE/GCV/raw/Images/19.x/stateSpindle.png)
+   		![State spindle](https://github.com/LETARTARE/GCV/raw/Images/19.x/stateSpindle.png)
+    
      - display machine positions, work positions with 'Lcd'
      - on the left indicators that indicate the status of the door and the position sensors
-        
-  ![Positions display](https://github.com/LETARTARE/GCV/raw/Images/19.x/positionsDisplay.png)
-	- in manual mode the **'mm'** red button toggles 'mm' <-> 'inch'
-    - *Control emission*
-        - a countdown of working time to track its progress
-          ![CountDown State](https://github.com/LETARTARE/GCV/raw/Images/19.x/countDownState.png)
-        - a button **Scan status** gives the state of the scan status Grbl and if it is active indicates the scanning period
-        - two visual provide an estimate of the total duration and the estimated time remaining 
-        - a toggle button to **pause** sending gcode file at the end of the current line, will send to 'Grbl', and **resume** sending,
-        - a button **...End** immediate ending allows forced to abandon the emissions controls,
    
-          	![Control end](https://github.com/LETARTARE/GCV/raw/Images/19.x/controlEnd.png)
+		![Positions display](https://github.com/LETARTARE/GCV/raw/Images/19.x/positionsDisplay.png)
+  
+	- in manual mode the **'mm'** red button toggles 'mm' <-> 'inch'
+    
+- *Control emission*
+ 
+       - a countdown of working time to track its progress
+     
+       ![CountDown State](https://github.com/LETARTARE/GCV/raw/Images/19.x/countDownState.png)
+
+       - a button **Scan status** gives the state of the scan status Grbl and if it is active indicates the scanning period
+       - two visual provide an estimate of the total duration and the estimated time remaining 
+       - a toggle button to **pause** sending gcode file at the end of the current line, will send to 'Grbl', and **resume** sending,
+       - a button **...End** immediate ending allows forced to abandon the emissions controls,
+   
+       	![Control end](https://github.com/LETARTARE/GCV/raw/Images/19.x/controlEnd.png)
 		
-    - *Consoles ('Receive', 'File', 'Code')*
+  - *Consoles ('Receive', 'File', 'Code')*
         
-        - *Receive*
+      - *Receive*
         
-            ![Receive](https://github.com/LETARTARE/GCV/raw/Images/19.x/receiveConsole.png)
-           - receives all operating messages during use
-          -  also allows you to send commands to Grbl by the buttons on the top right
-       - *File* 
-       		- *Is used nenu*
+        ![Receive](https://github.com/LETARTARE/GCV/raw/Images/19.x/receiveConsole.png)
+           	
+		- receives all operating messages during use
+        -  also allows you to send commands to Grbl by the buttons on the top right
+       
+	- *File* 
+       		
+		- *Is used nenu*
        		
        		![Load file to Edit](https://github.com/LETARTARE/GCV/raw/Images/19.x/loadFileToEdit.png)
-			- *Editor*
 
-            ![File](https://github.com/LETARTARE/GCV/raw/Images/19.x/fileConsole.png)
-           - edit, save, search the text for the console 'File', 
-			- with the ability to copy,
-        	- delete text part,
-        	- delete the selected (or all) text,
-        	- print the selected (or all)
+	- *Editor*
+
+          ![File](https://github.com/LETARTARE/GCV/raw/Images/19.x/fileConsole.png)
+        - edit, save, search the text for the console 'File', 
+		- with the ability to copy,
+        - delete text part,
+        - delete the selected (or all) text,
+        - print the selected (or all)
         	
-       - *Code*  
-	       - *Load a file*
+   	- *Code*  
+	    - *Load a file*
 
-	         ![Load file](https://github.com/LETARTARE/GCV/raw/Images/19.x/loadFile.png)
-			- *Sending file*
+	        ![Load file](https://github.com/LETARTARE/GCV/raw/Images/19.x/loadFile.png)
+
+		- *Sending file*
 
                ![Sending](https://github.com/LETARTARE/GCV/raw/Images/19.x/sendingConsole.png)
             
