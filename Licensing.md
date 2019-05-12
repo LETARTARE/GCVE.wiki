@@ -1,7 +1,7 @@
-##Licensing for GCV 19-xx :
+## Licensing for GCV 19-xx :
 
 ***
-####Note from the author:
+#### Note from the author:
 
 _GCV 19-xx was developed under the "copy-left" **GPLv3 license**.
 While the strong interest was extremely humbling, it brought up some concerns about taking steps to protect GCV for the open-source community but to still allow use for entrepreneurs._
