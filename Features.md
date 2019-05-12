@@ -170,6 +170,16 @@
 	- **unchecked** -> system offset : **W** -> write to Grbl
 	- **checked** -> Xw Yw Zw Tw parameters : **G5N** -> sends the command
 
+### Parameters GCV
+	
+   ![Parameters Grbl](https://raw.githubusercontent.com/LETARTARE/GCV/Images/19.x/parametersGCV.png)
+
+  - **'Travel'** indicates the available volume provided by the Grbl travel ( in Setting Grbl )
+  - **'Origin'** must indicate the position of the machine origin in the available physical space (give by Grbl travel )
+  - **'Machine min'** indicates the minimum lower corner 
+  - **'Machine max'** indicates the maximum upper corner 
+  - **'Mag'** is the position of the tool changer
+
 ### Options GCV
 
    ![Options GCV](https://raw.githubusercontent.com/LETARTARE/GCV/Images/19.x/optionsGCV.png)
