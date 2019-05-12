@@ -22,9 +22,7 @@
 
 - Button **'RST'** resets all coordinate systems offsets and G28, G30
 
-	#### Coordinates systems ####
-	
-	**XYZT** represent :
+- Coordinates systems : **XYZT** represent :
 	
 	![G5n Offset](https://raw.githubusercontent.com/LETARTARE/GCV/Images/19.x/g5nOffsetG54.png)
 
@@ -40,4 +38,5 @@
 
 - a breakpoint in a inches code 
 - push 'Resume' button for run
+- click on a line future, for a new breakpoint
 
