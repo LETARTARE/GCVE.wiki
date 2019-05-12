@@ -18,7 +18,7 @@
 	   * **anticipated** : reflects the RX buffer state (used in 'Check' mode)
 	   * **simplified** : call-response (used in 'Sending' mode)  
 	   
-###Axes
+### Axes
 
 ![GCV axes](https://raw.githubusercontent.com/LETARTARE/GCV/Images/19.x/gcvTravelAndAxes.png)
 
