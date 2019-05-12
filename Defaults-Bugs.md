@@ -10,6 +10,6 @@ _This wiki is intended to provide information on known bugs. Please feel free to
 * When loading a file :
 	 * 	decrease the loading and verification time,
 
-###Bugs
+### Bugs
 * When loading a file (> 1 million line) :
 	 * 	remove blockage for large file,
