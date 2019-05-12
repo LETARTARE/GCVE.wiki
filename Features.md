@@ -187,13 +187,12 @@
 - options  
 
 	-  Before you do anything, you must **set** the GCV behavior
-	-  For machining you must define the **origin point** of the workpiece in the Machine space
 	-  Also set the period of Grbl reports in ms [30..1000]
 	- Now if **program end** does not exist, GCV adds a **'M30'** after the last line of g-code
 	- In this version the most unrecognized commands are commented out (...) and (M6) also
 	- It is recommended not to use the increase in 3D visualization, because currently it slows down the execution speed of large files : *you have a progress bar and two estimates of duration that replace*
 	- ...
-	- All these options are saved at the end of session
+	- All these options are saved at the end of session or using 'Apply' button
 
 ### Help code
 
