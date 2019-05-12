@@ -68,25 +68,24 @@
     
 - *Control emission*
  
-    - a countdown of working time to track its progress
+    	- a countdown of working time to track its progress
      
        ![CountDown State](https://github.com/LETARTARE/GCV/raw/Images/19.x/countDownState.png)
 
-    - a button **Scan status** gives the state of the scan status Grbl and if it is active indicates the scanning period
-    - two visual provide an estimate of the total duration and the estimated time remaining 
-    - a toggle button to **pause** sending gcode file at the end of the current line, will send to 'Grbl', and **resume** sending,
-    - a button **...End** immediate ending allows forced to abandon the emissions controls,
+     - a button **Scan status** gives the state of the scan status Grbl and if it is active indicates the scanning period
+     - two visual provide an estimate of the total duration and the estimated time remaining 
+     - a toggle button to **pause** sending gcode file at the end of the current line, will send to 'Grbl', and **resume** sending,
+     - a button **...End** immediate ending allows forced to abandon the emissions controls,
    
        	![Control end](https://github.com/LETARTARE/GCV/raw/Images/19.x/controlEnd.png)
 		
 - *Consoles ('Receive', 'File', 'Code')*
+     - *Receive*
         
-    - *Receive*
-        
-        ![Receive](https://github.com/LETARTARE/GCV/raw/Images/19.x/receiveConsole.png)
-           	
-		- receives all operating messages during use
-        -  also allows you to send commands to Grbl by the buttons on the top right
+        	![Receive](https://github.com/LETARTARE/GCV/raw/Images/19.x/receiveConsole.png)		  
+
+			- receives all operating messages during use
+        	-  also allows you to send commands to Grbl by the buttons on the top right
        
     - *File*      		
 	 	- *Is used menu*
@@ -95,12 +94,12 @@
 
 		- *Editor*
 
-          ![File](https://github.com/LETARTARE/GCV/raw/Images/19.x/fileConsole.png)
-        - edit, save, search the text for the console 'File', 
-		- with the ability to copy,
-        - delete text part,
-        - delete the selected (or all) text,
-        - print the selected (or all)
+          	![File](https://github.com/LETARTARE/GCV/raw/Images/19.x/fileConsole.png)
+       	 	- edit, save, search the text for the console 'File', 
+			- with the ability to copy,
+        	- delete text part,
+        	- delete the selected (or all) text,
+        	- print the selected (or all)
         	
    	- *Code*  
 	    - *Load a file*
@@ -110,10 +109,10 @@
 	   - *Sending file*
 
             ![Sending](https://github.com/LETARTARE/GCV/raw/Images/19.x/sendingConsole.png)
-            
-             - receives at the beginning all the *numbered* lines to be sent from the file
-             - during the show highlighted brand commonly issued online
-             - a visual to center the course on three criteria:
+
+            - receives at the beginning all the *numbered* lines to be sent from the file
+            - during the show highlighted brand commonly issued online
+            - a visual to center the course on three criteria:
 				* emitted on line
 				* on the treated online
 				* on any line
