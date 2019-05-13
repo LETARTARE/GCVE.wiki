@@ -146,7 +146,17 @@
   - display a grid in the XY plane,
   - choice of viewing lines G0, G1.
   - with the help of the mouse you can have an estimate of the 3D position using the button 'shift'
-	  
+
+### Build Grbl
+
+![Settings Grbl](https://raw.githubusercontent.com/LETARTARE/GCV/Images/19.x/buildGrbl.png)
+
+- build infos
+	- version, date, user message, options
+	- '**R**' button for read informations
+	- explanation of options
+	- used board with pins assignation
+	- '**Change Grbl**' button  to load a new firmware in board 
 
 ### Settings Grbl
     
