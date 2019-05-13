@@ -152,9 +152,8 @@
 ![Settings Grbl](https://raw.githubusercontent.com/LETARTARE/GCV/Images/19.x/buildGrbl.png)
 
 - build infos
-	- version, date, user message, options
-	- '**R**' button for read informations
-	- explanation of options
+	- '**R**' button for read informations : version, date, user message, options ...
+	- explanations of options
 	- used board with pins assignation
 	- '**Change Grbl**' button  to load a new firmware in board 
 
