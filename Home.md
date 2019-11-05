@@ -14,8 +14,8 @@ I also want to mention **[Kosme](https://github.com/kosme/GrblHoming)** which wa
 
 GCV was rewritten 80%. It still uses  
 
-- the [**Qt framework**](https://www.qt.io/download-open-source/#section-2) (**5.9.6**),  
-- the library [**QGlViewer**](http://libqglviewer.com/) (**2.64**) based on Qt for 3D visualization,  
+- the [**Qt framework**](https://www.qt.io/download-open-source/#section-2) (**5.9.7**),  
+- the library [**QGlViewer**](http://libqglviewer.com/) (**2.71**) based on Qt for 3D visualization,  
 
 the software release is currently for **Win32 (Vista)** and for **Linux (Opensuse-Leap-42.3)**.
 #### *Anyone who can work on another system is welcome*.
