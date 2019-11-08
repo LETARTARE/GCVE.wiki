@@ -26,6 +26,6 @@ the software release is currently for **Win32 (Vista)** and for **Linux (Opensus
 
   - and the begin log in an external console
  
-	![GCV-19.05](https://raw.githubusercontent.com/LETARTARE/GCV/Images/19.x/externalLogBegin.png)
+	![GCV-19.05](https://raw.githubusercontent.com/LETARTARE/GCV/Images/19.x/externalLogColorBegin.png)
     
 He currently works only since the version **Grbl 1.1 ...**.  
