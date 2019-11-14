@@ -15,16 +15,19 @@ I also want to mention **[Kosme](https://github.com/kosme/GrblHoming)** which wa
 GCV was rewritten 80%. It still uses  
 
 - the [**Qt framework**](https://www.qt.io/download-open-source/#section-2) (**5.9.7**),  
-- the library [**QGlViewer**](http://libqglviewer.com/) (**2.71**) based on Qt for 3D visualization,  
+	and incorporated into Gcv :
+	- the library [**QGlViewer**](http://libqglviewer.com/) (**2.7.1**) based on Qt for 3D visualization,
+	- the library [**Log4qt**](https://github.com/MEONMedical/Log4Qt) (**1.5.0**) based on Qt for logs,  
+	- the modified library [**QExtSerialPort**](https://github.com/LETARTARE/qextserialport) (**1.2rc**) based on Qt for the serial link,  
 
-the software release is currently for **Win32 (Vista)** and for **Linux (Opensuse-Leap-42.3)**.
+the software release is currently for **Win32 (Vista)** and for **Linux64 (Opensuse-Leap-42.3)**.
 #### *Anyone who can work on another system is welcome*.
 
-  - global view after connection to GrblQ with Q = 'A'
+  - global view (Gcv-19.11) after connection to GrblQ with Q = 'A'
 
 	![GCV-19.05](https://raw.githubusercontent.com/LETARTARE/GCV/Images/19.x/afterConnecting.png)
 
-  - and the begin log in an external console
+  - and the begin color log in an external console
  
 	![GCV-19.05](https://raw.githubusercontent.com/LETARTARE/GCV/Images/19.x/externalLogColorBegin.png)
     
