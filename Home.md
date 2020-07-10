@@ -2,7 +2,7 @@ _Welcome to the GCV wiki!  Please feel free to modify these pages to help keep G
 
 **All texts have been translated by 'GOOGLE'.**
 
-### About GCV 19.xx
+### About GCV 20.xx
 
 GCV (Grbl Controller Visualizer) is a free, open source for controlling the motion of machines that move through **[Grbl](https://github.com/grbl/grbl)**
 
@@ -20,10 +20,10 @@ GCV was rewritten 80%. It still uses
 	- the library [**Log4qt**](https://github.com/MEONMedical/Log4Qt) (**1.5.0**) based on Qt for logs,  
 	- the modified library [**QExtSerialPort**](https://github.com/LETARTARE/qextserialport) (**1.2rc**) based on Qt for the serial link,  
 
-the software release is currently for **Win32 (Vista)** and for **Linux64 (Opensuse-Leap-42.3)**.
+the software release is currently for **Win32 (Vista)** , **Win64 (Win7)** and for **Linux64 (Opensuse-Leap-42.3, Leap-15.1)**.
 #### *Anyone who can work on another system is welcome*.
 
-  - global view (Gcv-19.11) after connection to GrblQ with Q = 'A'
+  - global view (Gcv-20.07) after connection to GrblQ with Q = 'A'
 
 	![GCV-19.05](https://raw.githubusercontent.com/LETARTARE/GCV/Images/19.x/afterConnecting.png)
 
