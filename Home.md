@@ -12,7 +12,7 @@ Since August 2014, '*Zapmaker*' meets no message, I think it has disappeared.
 Also, I want to ***honor him*** through this new version, which would not exist without him.  
 I also want to mention **[Kosme](https://github.com/kosme/GrblHoming)** which was at the origin of GrblController.
 
-GCV was rewritten 80%. It still uses  
+GCV was rewritten 95%. It still uses  
 
 - the [**Qt framework**](https://www.qt.io/download-open-source/#section-2) (**5.9.7**),  
 	and incorporated into Gcv :
