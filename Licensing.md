@@ -1,16 +1,16 @@
-## Licensing for GCV 19-xx :
+## Licensing for GCV YY-xx :
 
 ***
 #### Note from the author:
 
-_GCV 19-xx was developed under the "copy-left" **GPLv3 license**.
+_GCV YY-xx was developed under the "copy-left" **GPLv3 license**.
 While the strong interest was extremely humbling, it brought up some concerns about taking steps to protect GCV for the open-source community but to still allow use for entrepreneurs._
 
 ***
 
-GCV 19-xx is free software distributed under the terms of the GPLv3 license reproduced below (_See COPYING for more details._) GCV is certified open-source software, is not in the public domain, and its authors retain its copyright. 
+GCV YY-xx is free software distributed under the terms of the GPLv3 license reproduced below (_See COPYING for more details._) GCV is certified open-source software, is not in the public domain, and its authors retain its copyright. 
 
-	GCV (tm) 19-xx  Copyright (c) 2014-2019 LETARTARE
+	GCV (tm) YY-xx  Copyright (c) 2014-2021 LETARTARE
 
   GCV is free software: you can redistribute it and/or modify
   it under the terms of the GNU General Public License as published by
@@ -23,7 +23,7 @@ GCV 19-xx is free software distributed under the terms of the GPLv3 license repr
   GNU General Public License for more details.
 
   You should have received a copy of the GNU General Public License
-  along with GCV 19-xx.  If not, see <http://www.gnu.org/licenses/>.
+  along with GCV YY-xx.  If not, see <http://www.gnu.org/licenses/>.
 ```
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
