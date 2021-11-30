@@ -14,7 +14,7 @@ I also want to mention **[Kosme](https://github.com/kosme/GrblHoming)** which wa
 
 GCVE was rewritten 95%. It still uses  
 
-- the [**Qt framework**](https://www.qt.io/download-open-source/#section-2) (**5.9.7**),  
+- the [**Qt framework**](https://www.qt.io/download-open-source/#section-2) (**5.15.2**),  
 	and incorporated into Gcve :
 	- the library [**QGlViewer**](http://libqglviewer.com/) (**2.7.2**) based on Qt for 3D visualization,
 	- the library [**Log4qt**](https://github.com/MEONMedical/Log4Qt) (**1.5.0**) based on Qt for logs,  
