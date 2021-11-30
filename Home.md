@@ -1,21 +1,21 @@
-_Welcome to the GCV wiki!  Please feel free to modify these pages to help keep GCV up-to-date!_
+_Welcome to the GCVE wiki!  Please feel free to modify these pages to help keep GCVE up-to-date!_
 
 **All texts have been translated by 'GOOGLE'.**
 
-### About GCV 21.xx
+### About GCVE 21.xx
 
-GCV (Grbl Controller Visualizer) is a free, open source for controlling the motion of machines that move through **[Grbl](https://github.com/grbl/grbl)**
+GCVE (Grbl Controller Visualizer Extended) is a free, open source for controlling the motion of machines that move through **[Grbl](https://github.com/grbl/grbl)**
 
-GCV is a 3D extension of GrblController-3.6.1 by **[Zapmaker](https://github.com/zapmaker/GrblHoming)**.
+GCVE is a 3D extension of GrblController-3.6.1 by **[Zapmaker](https://github.com/zapmaker/GrblHoming)**.
 There is an very very old version **[GCV-3.6.1-T4](https://github.com/LETARTARE/GrblHoming/tree/Letartare/GCV-3.6.1-T4)**   
 Since August 2014, '*Zapmaker*' meets no message, I think it has disappeared.  
 Also, I want to ***honor him*** through this new version, which would not exist without him.  
 I also want to mention **[Kosme](https://github.com/kosme/GrblHoming)** which was at the origin of GrblController.
 
-GCV was rewritten 95%. It still uses  
+GCVE was rewritten 95%. It still uses  
 
 - the [**Qt framework**](https://www.qt.io/download-open-source/#section-2) (**5.9.7**),  
-	and incorporated into Gcv :
+	and incorporated into Gcve :
 	- the library [**QGlViewer**](http://libqglviewer.com/) (**2.7.2**) based on Qt for 3D visualization,
 	- the library [**Log4qt**](https://github.com/MEONMedical/Log4Qt) (**1.5.0**) based on Qt for logs,  
 	- the modified library [**QExtSerialPort**](https://github.com/LETARTARE/qextserialport) (**1.2rc**) based on Qt for the serial link,  
