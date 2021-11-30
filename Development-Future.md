@@ -14,7 +14,7 @@ _This page is intended to be a central place where GCV future development path o
 
 
 - **M6** tool change
-	- Creating a **table of tools** used in GCV
+	- Creating a **table of tools** used in GCVE
 	
 	![GCV Tools changer](https://raw.githubusercontent.com/LETARTARE/GCV/Images/19.x/changerToolAndCapture.png)
 
