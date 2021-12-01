@@ -1,29 +1,29 @@
-## Licensing for GCV YY-xx :
+## Licensing for GCVE YY-xx :
 
 ***
 #### Note from the author:
 
-_GCV YY-xx was developed under the "copy-left" **GPLv3 license**.
-While the strong interest was extremely humbling, it brought up some concerns about taking steps to protect GCV for the open-source community but to still allow use for entrepreneurs._
+_GCVE YY-xx was developed under the "copy-left" **GPLv3 license**.
+While the strong interest was extremely humbling, it brought up some concerns about taking steps to protect GCVE for the open-source community but to still allow use for entrepreneurs._
 
 ***
 
-GCV YY-xx is free software distributed under the terms of the GPLv3 license reproduced below (_See COPYING for more details._) GCV is certified open-source software, is not in the public domain, and its authors retain its copyright. 
+GCVE YY-xx is free software distributed under the terms of the GPLv3 license reproduced below (_See COPYING for more details._) GCVE is certified open-source software, is not in the public domain, and its authors retain its copyright. 
 
-	GCV (tm) YY-xx  Copyright (c) 2014-2021 LETARTARE
+	GCVE (tm) YY-xx  Copyright (c) 2014-2021 LETARTARE
 
-  GCV is free software: you can redistribute it and/or modify
+  GCVE is free software: you can redistribute it and/or modify
   it under the terms of the GNU General Public License as published by
   the Free Software Foundation, either version 3 of the License, or
   (at your option) any later version.
 
-  GCV is distributed in the hope that it will be useful,
+  GCVE is distributed in the hope that it will be useful,
   but WITHOUT ANY WARRANTY; without even the implied warranty of
   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
   GNU General Public License for more details.
 
   You should have received a copy of the GNU General Public License
-  along with GCV YY-xx.  If not, see <http://www.gnu.org/licenses/>.
+  along with GCVE YY-xx.  If not, see <http://www.gnu.org/licenses/>.
 ```
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
