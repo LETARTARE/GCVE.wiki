@@ -1,6 +1,6 @@
 _Welcome to the GCVE wiki!  Please feel free to modify these pages to help keep GCVE up-to-date!_
 
-**All texts have been translated by 'GOOGLE'.**
+**All texts have been translated by 'DEEPL'.**
 
 ### About GCVE 21.xx
 
